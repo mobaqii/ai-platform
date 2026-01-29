@@ -1,0 +1,11 @@
+apiVersion: platform.ai/v1alpha1
+kind: AIEvent
+metdata:
+  name: test-events
+spec:
+  namespace: "default"
+  name: "test"
+  source: "manual"
+  kind: "Pod"
+  severity: "info"
+  message: "this is my first event"

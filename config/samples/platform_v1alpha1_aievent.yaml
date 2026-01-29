@@ -1,0 +1,9 @@
+apiVersion: platform.platform.ai/v1alpha1
+kind: AIEvent
+metadata:
+  labels:
+    app.kubernetes.io/name: ai-platform
+    app.kubernetes.io/managed-by: kustomize
+  name: aievent-sample
+spec:
+  # TODO(user): Add fields here
